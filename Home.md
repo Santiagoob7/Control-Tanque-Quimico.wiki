@@ -2,16 +2,16 @@
 
 **Universidad de La Sabana — Facultad de Ingeniería**  
 **Asignatura:** Automatización Industrial e Internet Industrial de las Cosas (IIoT) — RA 2.3  
-**Autor:** Santiago Buendía  
-**Fecha:** Octubre de 2026  
+**Autor:** David Santiago Buendia Londoño
+**Fecha:** 3 de Octubre de 2026  
 
 ---
 
-## 1. Datos del Proyecto
+## 1. Datos del Taller
 
 | Campo | Detalle |
 | :--- | :--- |
-| **Proyecto** | Monitoreo y Control de Nivel para el Tanque Químico `TK-01` |
+| **Taller** | Monitoreo y Control de Nivel para el Tanque Químico `TK-01` |
 | **Software Utilizado** | CODESYS V3.5 (Tarea 1: Simulación temporizada y HMI) y OpenPLC Editor (Tarea 2: Control por sensores) |
 | **Lenguaje de Programación** | Diagrama de Contactos / Lógica Escalera (*Ladder Diagram - LD*) bajo norma IEC 61131-3 |
 | **Tiempo de Ciclo en OpenPLC** | `T#20ms` (Tarea cíclica `task0`, Prioridad `1`) |
@@ -19,9 +19,9 @@
 
 ---
 
-## 2. Resumen del Proyecto
+## 2. Resumen del Taller
 
-Este proyecto desarrolla y valida en simulación el sistema de monitoreo de nivel para el **Tanque Químico (`TK-01`)** mediante lógica Ladder. El sistema supervisa el nivel de líquido para evitar el desperdicio de producto por rebose y reducir el consumo de energía cuando el tanque se encuentra vacío o por debajo del nivel mínimo.
+Este Taller se desarrolla y valida en simulación el sistema de monitoreo de nivel para el **Tanque Químico (`TK-01`)** mediante lógica Ladder. El sistema supervisa el nivel de líquido para evitar el desperdicio de producto por rebose y reducir el consumo de energía cuando el tanque se encuentra vacío o por debajo del nivel mínimo.
 
 El tanque dispone de tres sensores discretos de nivel ($B_1, B_2, B_3$) y una baliza de cinco luces piloto ($H_1$ a $H_5$). Además de indicar los cuatro estados normales de llenado (Vacío, Nivel Bajo, Nivel Correcto y Rebose), la lógica detecta lecturas incoherentes por fallas en los sensores y activa una alarma de error ($H_5$).
 
